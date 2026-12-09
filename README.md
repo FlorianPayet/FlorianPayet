@@ -1,5 +1,9 @@
 # 💫 About Me:
-🔭 Je travaille actuellement sur des projets de gestion et de traitement de données géographiques, d'automatisation SIG et de développement d'applications cartographiques.<br>🌱 J'apprends actuellement C++, Python, TypeScript, Docker et le développement de systèmes d'information géographiques.<br>
+### Salut, moi c'est Florian 👋
+
+- **Étudiant en Master 2 Technologies des Systèmes d'Information** à **GéoData Paris**, je m'intéresse au développement informatique et à la géomatique.
+- J'utilise principalement **Python, C++, TypeScript, PostgreSQL/PostGIS, QGIS et Docker**
+- Parcours en géomatique et télédétection, avec une spécialisation dans l'étude des risques naturels, l'environnement et l'analyse spatiale.<br>
 
 
 ## 🌐 Socials:
