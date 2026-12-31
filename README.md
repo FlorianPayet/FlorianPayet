@@ -1,5 +1,5 @@
 # 💫 About Me:
-### Salut, moi c'est Florian 👋
+### Salut, moi c'est Florian !
 
 - **Étudiant en Master 2 Technologies des Systèmes d'Information** à **GéoData Paris**, je m'intéresse au développement informatique et à la géomatique.
 - J'utilise principalement **Python, C++, TypeScript, PostgreSQL/PostGIS, QGIS et Docker**
